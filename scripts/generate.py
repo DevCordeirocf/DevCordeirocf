@@ -31,8 +31,8 @@ PHOTO = "assets/photo.jpg"
 
 # Linhas do "git log", da mais recente para a mais antiga: (ref ou None, mensagem)
 ABOUT = [
-    ("HEAD -> main", "estagiário em TI, mirando a efetivação em 2027"),
-    (None, "finalizando Análise e Desenvolvimento de Sistemas na Facimp"),
+    ("HEAD -> main", "efetivado como desenvolvedor de sistemas"),
+    (None, "formado em Análise e Desenvolvimento de Sistemas na Facimp"),
     ("tag: freelance", "sistema web para uma corretora de imóveis, com uma sócia"),
     (None, "abriu MEI e começou a atender clientes como PJ"),
     (None, "primeiro deploy em produção"),
